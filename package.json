@@ -1,0 +1,14 @@
+{
+  "name": "packet-highway",
+  "version": "1.0.0",
+  "description": "3D real-time network traffic visualizer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sudo": "sudo node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0"
+  }
+}
